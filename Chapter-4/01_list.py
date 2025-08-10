@@ -1,5 +1,8 @@
 #   list can be changes for the existing data  not create  new  list  but string not changes existing  it can be always changes new string create 
   # it is muttable means is changes
+  # in python list inside the list is allowed
+  # eg : marks = [["Harry" , 100] , ["vishal", 200], ] it is  very hey complex
+
 
 #  python list is containers to store a set of values of any data type
 # eg : friends = ["apple" , "akash", "rohan" ,7, false]
