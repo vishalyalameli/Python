@@ -5,6 +5,10 @@
 # sets are Unindexed => Cannot access  element by index
 # there is no way to chabge items in sets
 # Sets cannot duplicate values
+# Set is immutable  , set because sets in python require all their elements to be immutable and hashable
+# list are mutable  and not hashable , so they cannot be added to a set.
+
+
 
 
 
