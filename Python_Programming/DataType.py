@@ -26,6 +26,5 @@ logger.info(f"cost of  bricks  per unit  is {Cost_Of_brikc}")
 E:\Python_New\Python_Programming>py DataType.py       
 cost of brikc per unit is 10.5
 2026-01-11 19:06:16.852 | INFO     | __main__:<module>:23 - cost of  bricks  per unit  is 10.5
-
 '''
 
